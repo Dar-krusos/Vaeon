@@ -1141,49 +1141,35 @@ div:not([class*=accountProfilePopoutWrapper]) > div > div > div > div > [class*=
 }
 
 /* USER PROFILE */
-[class*=root]:has([class*=user-profile-modal]) {
-    background-color: transparent;
-    border-radius: calc(var(--roundness) * 2) !important;
+[class*=editingPanelExpanded] > [class*=user-profile-modal] /* profile window */ {
+    border-radius: 0 calc(var(--roundness) * 2) calc(var(--roundness) * 2) 0 !important;
 }
 [class*=user-profile-modal] /* profile window */ {
-    background-color: var(--background-1);
     border-radius: calc(var(--roundness) * 2) !important;
 }
-[class*=user-profile-modal] > [class*=inner] /* profile window */ {
-    border-radius: calc(var(--roundness) * 2) !important;
-}
+[class*=editingPanel_],
 [class*=user-profile-modal-v2] /* profile window */ {
-    width: 1440px;
-    height: 960px;
     background-color: var(--background-2);
-    border-radius: calc(var(--roundness) * 2) !important;
+    background-image: none !important;
 }
-[class*=modalCloseButton] /* close button */ {
+[aria-label="Close"] /* close button */ {
     margin: calc(var(--roundness) / 2);
 }
 [class*=profile__] /* profile card */ {
     background-color: transparent;
+    box-shadow: none;
+    outline: none;
 }
 [class*=profile__] [class*=banner] /* banner */ {
     border-radius: var(--roundness);
 }
-[class*=userProfileModalOuter] [class*=pencilContainer] /* edit profile button */ {
-    top: 2px !important;
-    right: 2px !important;
-    scale: 50%;
-}
-[aria-label="Board"] section {
-    border: grey 1px;
-}
+[class*=recommendationsContainer] /* recommendations container */,
 [aria-label="Board"] section [class*=container] {
     background-color: transparent;
+    border: none;
 }
 [id="activity-tab"] [class*=card] /* activity list */ {
     background-color: transparent;
-}
-[id="activity-tab"] [class*=tabPanelScroller] [class*=headings] /* activity list headers */,
-[id="activity-tab"] [class*=tabPanelScroller] [class*=card] > [class*=header_] /* activity list card headers */ {
-    align-self: center;
 }
 
 /* SETTINGS MENUS */
