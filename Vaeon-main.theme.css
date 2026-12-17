@@ -166,7 +166,7 @@ ____   ____
 }
 
 /* BACKGROUND */
-[class*=app] > [class*=bg] {
+[class^=app] > [class^=bg] {
     background: var(--background-url) center / cover no-repeat;
     position: fixed;
     inset: 0;
